@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hola, soy Fabian 👋
 
-<!--
-**Fabian-visual/Fabian-visual** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudiante de Informática (TSU) en IUTEPAL Valencia y desarrollador junior. Construyo sistemas de gestión, automatizaciones y apps móviles que resuelven problemas reales de negocio.
 
-Here are some ideas to get you started:
+## 🛠️ Tecnologías
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **Lenguajes:** Python, Dart
+- **Móvil:** Flutter
+- **Bases de datos y backend:** PostgreSQL, Supabase
+- **Otras herramientas:** Git, GitHub, APIs REST, Excel
+
+## 🚀 Proyectos destacados
+
+- **Sistema de gestión para Innova Maderas Vargas:** aplicación de escritorio en Python para administrar el negocio de una carpintería. Es también mi proyecto de tesis.
+- **Mis Deudas:** app en Flutter para llevar el control de deudas personales, pensada para el mercado hispanohablante.
+- **Bot buscador de proveedores:** script en Python que busca y compara proveedores internacionales.
+
+## 📫 Contacto
+
+- Correo: fabianvasquezp13@gmail.com
+
+Disponible para trabajo remoto como desarrollador junior 💻
